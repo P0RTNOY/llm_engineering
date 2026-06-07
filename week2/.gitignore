@@ -1,0 +1,20 @@
+# Environments
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Gradio Cache
+.gradio/
+
+# Databases
+*.db
+
+# Virtual Environments
+venv/
+.venv/
+env/
