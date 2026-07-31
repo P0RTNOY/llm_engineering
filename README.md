@@ -1,29 +1,45 @@
-# 🚀 LLM Engineering Bootcamp Portfolio
+# LLM Engineering Portfolio
 
-Welcome to my portfolio repository for the **"Become an LLM Engineer in 8 Weeks"** bootcamp! 
+Hands-on work from the **Become an LLM Engineer in 8 Weeks** bootcamp. This repository records my completed work through Week 5, from calling foundation models to building and evaluating retrieval-augmented generation (RAG) systems.
 
-This repository documents my journey of mastering Large Language Models (LLMs), Generative AI, Retrieval-Augmented Generation (RAG), LoRA, and AI Agents. Throughout this course, I am building and deploying real-world AI applications, transitioning from an API consumer to an AI engineer.
+## Progress
 
----
+| Week | Focus | Selected work |
+| --- | --- | --- |
+| [Week 1](./week1/) | LLM fundamentals | Webpage summarization, local models with Ollama, company brochure generation, and a conversational tutor. |
+| [Week 2](./week2/) | Frontier models and agents | Gradio chat interfaces, multi-provider model experiments, image generation, and tool-calling assistants. |
+| [Week 3](./week3/) | Model foundations and multimodality | Hugging Face pipelines, tokenizers, model inference, and a meeting-minutes creator. |
+| [Week 4](./week4/) | Code generation | Code-generation workflows, generated tests and documentation, plus optimization experiments. |
+| [Week 5](./week5/) | Retrieval-augmented generation | Document ingestion, Chroma vector stores, retrieval and reranking, answer evaluation, and an Insurellm expert assistant. |
 
-## 📂 Weekly Progress & Projects
+## Technology Stack
 
-### [Week 1: LLM Fundamentals & AI Agents](./week1/README.md)
-* **Webpage Summarizer:** Scrapes and summarizes web content using OpenAI's API.
-* **Local AI Integration:** Swapped cloud models for local open-source models using Ollama (`llama3.2`).
-* **Company Brochure Generator:** A multi-step workflow extracting links and generating professional marketing materials.
-* **Interactive AI Tutor:** An AI-powered educational assistant managing conversational memory (statelessness).
+- Python and Jupyter notebooks
+- OpenAI, Anthropic, Gemini, Groq, and Ollama models
+- Gradio for interactive applications
+- LangChain, LiteLLM, and Chroma for RAG workflows
+- Hugging Face, PyTorch, and scikit-learn for model and data experiments
 
-### Week 2: (In Progress...)
-*(Content coming soon!)*
+## Getting Started
 
----
+This project uses Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
-## 🛠️ Technologies & Stack
-* **Languages:** Python
-* **LLM APIs:** OpenAI (GPT-4o-mini, etc.)
-* **Local Models:** Ollama, Llama 3.2
-* **Tools & Libraries:** Jupyter, `openai`, `beautifulsoup4`, `requests`
+```bash
+uv sync
+```
 
-## 📚 Original Course Material
-If you are looking for the original instructions from the course instructor, please refer to the [COURSE_README.md](./COURSE_README.md).
+Create a local `.env` file for the credentials required by the notebook or application you want to run. For example, OpenAI-backed exercises require `OPENAI_API_KEY`. Keep this file local: it is ignored by Git.
+
+Open the relevant notebook in a Jupyter environment configured for this project. Where a week includes a Gradio application, run it from that week’s directory with `uv run python app.py`. Week 5 applications also require their local vector store to be built by the matching ingestion workflow first.
+
+## Repository Layout
+
+```text
+week1/ … week5/       Completed course work and exercises
+community-contributions/  Community examples supplied with the course
+guides/ and setup/     Course guidance and environment setup materials
+```
+
+## Course Material
+
+For the original course instructions and supporting material, see [COURSE_README.md](./COURSE_README.md).
